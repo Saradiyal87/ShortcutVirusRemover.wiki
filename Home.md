@@ -9,5 +9,5 @@ If it's your computer, then there are many ways to get rid of it forever. But if
 Shortcut virus remover normally takes less than five seconds to recover damaged data from a USB flash drive, but sometimes it may take a few extra seconds if it is a larger-size flash drive or if it is an external hard disk. Shortcut virus remover offers a totally free service, and you don't need to pay to download or use it. It is 100% free. We recommend you to keep it on your USB device at all times because no one knows when the next attack will take place. You can forget about this tool after storing it on your external USB device because it will take less than 4 KB of storage and will not be damaged by virus attacks due to its very simple codes. Shortcut Virus Remover is compatible with all Windows versions and will also run in safe mode or even only with MS-DOS.
 
 Shortcut Virus Remover official web page: [https://www.shortcutvirusremover.com](https://www.shortcutvirusremover.com).<br>
-You can download Shortcut Virus Remover 4Kb version from this web site.
+You can download Shortcut Virus Remover 4Kb version from this web site.<br>
 If you have any further question please check " **Help (FAQ)** " page or email to admin@shortcutvirusremover.com.
